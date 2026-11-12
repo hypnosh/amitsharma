@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1">
+
+<title>
+The Best Abstraction in a Project Can Hide in One Function · Amit Sharma - Digital Product Leader
+</title>
+
+
+    <meta 
+        name="description"
+        content="A look at how a single betting function in a multiplayer poker app revealed a useful software design principle: model the underlying operation, not the visible user action.">
+
+
+
+
+
+
+    <script>
+    (function(w,d,s,l,i){
+        w[l]=w[l]||[];
+        w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;
+        j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PZLNJQ45');
+    </script>
+
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    referrerpolicy="no-referrer">
+    
+
+
+<script src="/scripts/script.min.25e8f95a24e7ce4d4258953f992c6b7906105849da573ddda1f48061c0ecbfd6.js"></script>
+
+
+
+
+  
+  
+  
+  
+  
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Amit Sharma","url":"https://www.amitsharma.tech/"},"dateModified":"2026-11-12T12:57:30+05:30","datePublished":"2026-11-12T12:57:30+05:30","description":"A look at how a single betting function in a multiplayer poker app revealed a useful software design principle: model the underlying operation, not the visible user action.","headline":"The Best Abstraction in a Project Can Hide in One Function","mainEntityOfPage":{"@id":"https://www.amitsharma.tech/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/","@type":"WebPage"},"publisher":{"@type":"Person","name":"Amit Sharma","url":"https://www.amitsharma.tech/"},"url":"https://www.amitsharma.tech/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/"}
+  </script>
+
+
+
+    <link
+        rel="stylesheet"
+        href="/css/styles.min.34a0a6f2f632161556c9642bc21c8279f3ba9d1126533c3b210d17bedd577c6a.css">
+    <link rel="canonical" href="https://www.amitsharma.tech/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/">
+
+</head>
+
+<body>
+
+
+<noscript>
+    <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-PZLNJQ45"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden">
+    </iframe>
+</noscript>
+
+ 
+
+<header>
+
+    <nav class="nav1">
+    
+        <a href="/" class="brand" title="Go home">amitsharma.tech</a>
+    
+        <button title="Menu" class="hamburger"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+    <nav class="realnav">
+    
+        <a href="/about/" title="Who am I">About</a>
+        <a href="/speaking/" class="highlight" title="Speaking topics and formats">Speaking</a>
+        <a href="/posts/" title="The blog">Writing</a>
+        
+        <a href="/product-market-fit-primer/" class="highlight" title="A book I wrote">The PMF Primer</a>
+        <a href="/officehours/" title="Talk to me">Office Hours</a>
+        <a href="https://www.productproblemsolver.com/fractionalproducthead" title="See how I work">Work With Me</a>
+
+    </nav>
+    
+
+</header>
+<main>
+    
+
+<article class="page">
+
+    <header class="page-header">
+
+        <h1>The Best Abstraction in a Project Can Hide in One Function</h1>
+
+        
+        <p class="page-description">
+            A look at how a single betting function in a multiplayer poker app revealed a useful software design principle: model the underlying operation, not the visible user action.
+        </p>
+        
+        
+            12 November 2026
+        
+    </header>
+
+    <div class="page-content">
+        <p>A few weeks ago, I went back to a project a friend and I had built around 2020. Poker-V was a browser-based multiplayer Texas Hold&rsquo;em application. Players could create a private table, invite friends and play a game without having to install anything.</p>
+<p>Going through the old code brought back a lot of memories, but one particular function caught my attention. It was called <code>Bet</code>, and it was intended to be the central point through which every betting action in the game would pass.</p>
+<p>At first glance, betting in Texas Hold&rsquo;em doesn&rsquo;t seem particularly complicated from an interface perspective. A player can check, call, raise, fold or go all-in. You could build five different operations to handle these actions, each with its own set of conditions and rules. But that would be modelling the interface rather than the underlying operation.</p>
+<p>What all these actions have in common is that they change how much a player has committed to the current betting round. The difference lies in the amount they are committing and the circumstances in which they are allowed to do so.</p>
+<p>That distinction led us towards a more interesting way of thinking about the problem.</p>
+<h2 id="model-the-underlying-operation-not-the-visible-action">Model the underlying operation, not the visible action</h2>
+<p>The idea was to have one central function responsible for processing a player&rsquo;s contribution. The client would communicate the intended bet, while the backend would be responsible for interpreting it in the context of the current game state.</p>
+<p>For example, checking means making no additional contribution when there is nothing to match. Calling means bringing your contribution up to the current amount required. Raising means committing more than that amount, while folding means withdrawing from the hand. Going all-in means committing whatever chips you have available.</p>
+<p>These are five different actions from the player&rsquo;s perspective, but they all affect the same underlying state: the player&rsquo;s contribution to the betting round.</p>
+<p>The backend therefore needs to know more than what button the player clicked. It needs to know how much that player has already committed on the current street, what the current bet is, whose turn it is, and how many chips the player has left. With that context, it can determine what the requested contribution represents and whether it is legal.</p>
+<p>This was the direction we wanted to take with <code>Bet</code>: one authoritative place for the betting logic, rather than having clients make decisions independently and then asking the backend to reconcile them.</p>
+<h2 id="a-single-entry-point-doesnt-make-the-problem-simple">A single entry point doesn&rsquo;t make the problem simple</h2>
+<p>The function in the repository is an unfinished implementation of that idea. It retrieves the existing bets, adds the new contribution, updates the player&rsquo;s bet and status, and has the outline of the subsequent operations: updating the pot, adjusting the player&rsquo;s stack, moving the action pointer and determining whether the betting round is complete.</p>
+<p>The comments also reveal where we still had work to do, particularly around pot calculations and side pots. Those are not trivial details in poker. When players go all-in for different amounts, the pot has to be divided into layers, with different players eligible to win each layer. Getting that right requires careful accounting across the entire hand.</p>
+<p>We hadn&rsquo;t completed all of this when the project stopped. The function was a work in progress, not a finished betting engine. But the architectural intention is still something I find useful.</p>
+<p>A good abstraction doesn&rsquo;t eliminate complexity. It gives complexity a sensible place to live.</p>
+<h2 id="the-lesson-beyond-poker">The lesson beyond poker</h2>
+<p>I see this pattern in product and software design quite often. Interfaces tend to reflect the choices visible to users, and it is tempting to build the underlying system around those same choices. Sometimes that&rsquo;s appropriate. But often, several apparently different actions are just different ways of changing the same underlying state.</p>
+<p>Finding that common operation can lead to a cleaner interface, less duplicated logic and clearer ownership of business rules. It can also make the system easier to extend, because a new user-facing action doesn&rsquo;t necessarily require a completely new backend operation.</p>
+<p>Revisiting six-year-old code is an interesting exercise. There are plenty of things I&rsquo;d approach differently today, and plenty of unfinished work. But occasionally, you come across a design decision that still makes sense.</p>
+<p>For me, <code>Bet</code> was one of those decisions. Not because we had perfected the implementation, but because we had identified the right question to ask: what is the underlying operation we&rsquo;re really trying to model?</p>
+
+    </div>
+
+    
+    <div class="page-nav">
+        
+        
+        
+        
+            <a href="/posts/2026-10-14-poker-taught-me-to-stop-confusing-good-decisions-with-good-outcomes/" rel="prev" class="prev-article" title="Poker Taught Me to Stop Confusing Good Decisions With Good Outcomes">
+            ← Previous
+            </a>
+        
+        
+    
+    </div>
+            
+
+
+<section class="related-posts">
+    <h2>Related Posts</h2>
+
+    <div class="related-posts-grid">
+        
+        <article class="related-post-card">
+            <h3>
+                <a href="/posts/zero-trust-better-than-low-trust/">Zero Trust Gives a Better Experience Than Low Trust</a>
+            </h3>
+
+            
+                <p>Zero trust can create a better user experience …</p>
+            
+
+            <time>2 September 2026</time>
+        </article>
+        
+        <article class="related-post-card">
+            <h3>
+                <a href="/posts/stop-hunting-for-pmf-start-diagnosing-the-fit/">Stop hunting for PMF. Start diagnosing the fit.</a>
+            </h3>
+
+            
+                <p>Stop hunting for product-market fit. Learn how to …</p>
+            
+
+            <time>5 October 2026</time>
+        </article>
+        
+        <article class="related-post-card">
+            <h3>
+                <a href="/posts/old-code-old-thinking/">Old Code, Old Thinking</a>
+            </h3>
+
+            
+                <p>I revisited some old code recently and was …</p>
+            
+
+            <time>15 September 2026</time>
+        </article>
+        
+    </div>
+</section>
+
+    
+
+    
+
+    
+
+</article>
+
+
+</main>
+<footer>
+
+<p>
+
+© 2026 Amit Sharma
+
+</p>
+<p><a class="randomlink-in-footer" title="I was missing the subreddit, so here it is" href="/r/random">/r/random</a></p>
+
+</footer>
+
+</body>
+
+</html>

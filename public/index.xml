@@ -6,8 +6,15 @@
     <description>Recent content on Amit Sharma - Digital Product Leader</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 30 Oct 2026 11:03:26 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 12 Nov 2026 12:57:30 +0530</lastBuildDate>
     <atom:link href="https://www.amitsharma.tech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Best Abstraction in a Project Can Hide in One Function</title>
+      <link>https://www.amitsharma.tech/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/</link>
+      <pubDate>Thu, 12 Nov 2026 12:57:30 +0530</pubDate>
+      <guid>https://www.amitsharma.tech/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/</guid>
+      <description>&lt;p&gt;A few weeks ago, I went back to a project a friend and I had built around 2020. Poker-V was a browser-based multiplayer Texas Hold&amp;rsquo;em application. Players could create a private table, invite friends and play a game without having to install anything.&lt;/p&gt;&#xA;&lt;p&gt;Going through the old code brought back a lot of memories, but one particular function caught my attention. It was called &lt;code&gt;Bet&lt;/code&gt;, and it was intended to be the central point through which every betting action in the game would pass.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Exploratory Call with Amit Sharma</title>
       <link>https://www.amitsharma.tech/exploratory-call/</link>
