@@ -7,9 +7,9 @@ date: 2026-09-21
 
 seo:
   title: "The Product Market Fit Primer — A Founder's Workbook by Amit Sharma"
-  description: "A practical workbook for founders figuring out whether they're building something a specific market actually needs and will pay for. Digital PDF, ₹1,999."
+  description: "A practical workbook for founders figuring out whether they're building something a specific market actually needs and will pay for. Digital PDF, ₹1,499."
   og_title: "The Product Market Fit Primer"
-  og_description: "A founder's workbook by Amit Sharma. Digital PDF, ₹1,999. Instant delivery."
+  og_description: "A founder's workbook by Amit Sharma. Digital PDF, ₹1,499. Instant delivery."
   og_type: "product"
   og_image: "images/pmf/framework.png"
   twitter_card: "summary_large_image"
@@ -18,8 +18,9 @@ product:
   title: "The Product Market Fit Primer"
   subtitle: "A founder's workbook"
   format: "Digital PDF"
-  price_display: "₹1,999"
-  price_amount: 1999
+  price_display: "₹1,499"
+  price_was: "₹1,999"
+  price_amount: 1499
   currency: "INR"
   delivery: "Instant digital delivery."
 
@@ -234,7 +235,7 @@ offer:
   eyebrow: "The offer"
   title: "The Product Market Fit Primer"
   subtitle: "A founder's workbook"
-  cta_label: "Get the Primer for ₹1,999+GST"
+  cta_label: "Get the Primer for ₹1,499"
   microcopy: "Instant digital delivery."
   checklist:
     - "The complete digital PDF + AI Companion"
@@ -279,7 +280,7 @@ feedback:
   title: "Visitor feedback"
   question: "What, if anything, is holding you back from getting the Primer?"
   options:
-    - "I'm not sure it's worth ₹1,999."
+    - "I'm not sure it's worth ₹1,499."
     - "I'm not clear on what I'll actually get."
     - "I'm not sure I need this right now."
     - "I think I can do this myself with AI or free resources."

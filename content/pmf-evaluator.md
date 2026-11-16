@@ -156,7 +156,7 @@ evaluator:
         headline: "You've identified what to investigate. Now work through it systematically."
         body: "The Product Market Fit Primer is a practical workbook that helps you develop hypotheses, assess the opportunity, conduct customer discovery, capture evidence, design experiments and synthesise what you learn."
         ai_note: "Its AI companion helps you work through the material, structure your reasoning and challenge assumptions. It cannot independently establish real-world evidence."
-        price_label: "Price: ₹1,999"
+        price_label: "Price: ₹1,499"
         cta: "Explore the Product Market Fit Primer"
 ---
 

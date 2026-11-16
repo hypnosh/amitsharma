@@ -39,6 +39,10 @@ h3 { font-size: 1.45rem; line-height: 1.2; }
 .buy-row { display: flex; align-items: center; gap: 1.25rem; margin-top: 2rem; }
 .buy-row strong, .buy-row small, .offer small { display: block; }
 .buy-row strong { font-size: 2rem; font-weight: 400; }
+.price-was { display: block; font-size: 1.35em; font-weight: 400; color: var(--slate, #8a94a6); text-decoration: line-through; }
+.offer-price-wrap { align-self: start; justify-self: end; display: flex; flex-direction: column; align-items: flex-end; }
+.offer-price-wrap .price-was { font-size: 14pt; }
+.final .price-was { width: fit-content; margin: 12pt auto 0; font-size: 16pt; }
 .buy-row small, .offer small { color: var(--muted); font: .7rem/1.4 var(--sans); }
 .book { aspect-ratio: .7; padding: 3.5rem; border: .3rem solid var(--ink); background: var(--midnight); box-shadow: -1rem 1.2rem 0 #03080d, 2rem 2rem 4rem #0009; transform: perspective(70rem) rotateY(-8deg) rotateZ(1deg); }
 .book i { display: block; width: 4rem; height: 2px; background: var(--terracotta); }
@@ -186,7 +190,8 @@ blockquote { margin: 2rem 0; padding-left: 1.5rem; border-left: 2px solid var(--
   .audience > article { padding-inline: 1.25rem; }
   .offer { width: min(100% - 30pt, 540pt); grid-template-columns: 1fr; grid-template-rows: auto; gap: 0; padding: 34pt; }
   .offer-heading h2 { font-size: 38pt; }
-  .offer-price { grid-row: 2; width: fit-content; margin-top: 22pt; }
+  .offer-price-wrap { grid-row: 2; width: fit-content; margin-top: 22pt; align-items: flex-start; }
+  .offer-price { margin-top: 0; }
   .offer-checklist { grid-row: 3; margin-top: 28pt; }
   .offer-checklist::before { width: 100%; }
   .offer-action { grid-column: 1; grid-row: 4; width: min(100%, 260pt); margin-top: 30pt; }
