@@ -10,6 +10,10 @@
 {{ with .Params.seoTitle }}{{ . }}{{ else }}{{ if $.IsHome }}{{ $.Site.Title }}{{ else }}{{ $.Title }} · {{ $.Site.Title }}{{ end }}{{ end }}
 </title>
 
+{{ if $.IsHome }}
+    <meta name="keywords" content="{{ .Site.Params.keywords }}">
+{{ end }}
+
 {{ with .Description }}
     <meta 
         name="description"
