@@ -124,4 +124,4 @@ It was just allowed to matter too soon.
 
 _Working through a similar product challenge?_
 
-_[Book a 45-minute Product Office Hours session](https://cal.id/amitsharma-product/office-hours)_.
+_[Book a 45-minute Product Office Hours session](/officehours/)_.

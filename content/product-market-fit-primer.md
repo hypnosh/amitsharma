@@ -7,9 +7,9 @@ date: 2026-09-21
 
 seo:
   title: "The Product Market Fit Primer — A Founder's Workbook by Amit Sharma"
-  description: "A practical workbook for founders figuring out whether they're building something a specific market actually needs and will pay for. Digital PDF, ₹1,499."
+  description: "A practical workbook for founders figuring out whether they're building something a specific market actually needs and will pay for. Digital PDF."
   og_title: "The Product Market Fit Primer"
-  og_description: "A founder's workbook by Amit Sharma. Digital PDF, ₹1,499. Instant delivery."
+  og_description: "A founder's workbook by Amit Sharma. Digital PDF. Instant delivery."
   og_type: "product"
   og_image: "images/pmf/framework.png"
   twitter_card: "summary_large_image"
@@ -18,13 +18,13 @@ product:
   title: "The Product Market Fit Primer"
   subtitle: "A founder's workbook"
   format: "Digital PDF"
-  price_display: "₹1,499"
+  price_display: "₹0"
   price_was: "₹1,999"
-  price_amount: 1499
+  price_amount: 0
   currency: "INR"
   delivery: "Instant digital delivery."
 
-purchase_url: "https://www.kelviq.com/buy/6f4387d8-22a7-4205-8994-30bde01e6b13/?enabled=own-it-forever&plan_identifier=own-it-forever&charge_period=ONE_TIME&success_url=https%3A%2F%2Fwww.amitsharma.tech%2Fproduct-market-fit-primer%2Fsuccess&cancel_url=https%3A%2F%2Fwww.amitsharma.tech%2Fproduct-market-fit-primer%2F"
+purchase_url: "https://topmate.io/amitsharma_product/2417455"
 
 navigation:
   brand: "PMF Primer"
@@ -235,7 +235,7 @@ offer:
   eyebrow: "The offer"
   title: "The Product Market Fit Primer"
   subtitle: "A founder's workbook"
-  cta_label: "Get the Primer for ₹1,499"
+  cta_label: "Get the Primer"
   microcopy: "Instant digital delivery."
   checklist:
     - "The complete digital PDF + AI Companion"
@@ -280,7 +280,6 @@ feedback:
   title: "Visitor feedback"
   question: "What, if anything, is holding you back from getting the Primer?"
   options:
-    - "I'm not sure it's worth ₹1,499."
     - "I'm not clear on what I'll actually get."
     - "I'm not sure I need this right now."
     - "I think I can do this myself with AI or free resources."
