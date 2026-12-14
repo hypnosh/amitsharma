@@ -6,8 +6,15 @@
     <description>Recent content on Amit Sharma - Digital Product Leader</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 12 Nov 2026 12:57:30 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:39:01 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Would You Drive a Car Made of 3D-Printed Nuts and Bolts?</title>
+      <link>http://localhost:1313/posts/2026-12-would-you-drive-a-car-made-of-3d-ptinted-nuts-bolts/</link>
+      <pubDate>Mon, 14 Dec 2026 09:39:01 +0530</pubDate>
+      <guid>http://localhost:1313/posts/2026-12-would-you-drive-a-car-made-of-3d-ptinted-nuts-bolts/</guid>
+      <description>&lt;p&gt;Imagine someone offering you a car assembled entirely from 3D-printed nuts, bolts, brackets and other mechanical components.&lt;/p&gt;&#xA;&lt;p&gt;Every part has been printed to specification. The nuts fit the bolts. The brackets hold together. The engine starts. The wheels turn. The car even completes a test drive around the block.&lt;/p&gt;&#xA;&lt;p&gt;Would you drive it to Pune?&lt;/p&gt;&#xA;&lt;p&gt;You might reasonably ask a few questions first. What material was used? How much load can the components withstand? How do they behave under repeated stress? What happens when temperatures change? Has the assembly been tested beyond a short demonstration?&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Best Abstraction in a Project Can Hide in One Function</title>
       <link>http://localhost:1313/posts/2026-11-12-the-best-abstraction-in-a-project-can-hide-in-one-function/</link>
