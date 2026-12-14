@@ -3,6 +3,14 @@ date: '2026-12-14T09:39:01+05:30'
 draft: false
 title: 'Would You Drive a Car Made of 3D-Printed Nuts and Bolts?'
 description: "Vibe coding makes software creation easier, but working prototypes aren't necessarily production-ready products. Why engineering discipline still matters."
+tags:
+ - Vibe Coding
+ - AI Development
+ - Software Engineering
+ - Product Management
+ - Product Leadership
+ - Startups
+ - Technical Debt
 ---
 
 Imagine someone offering you a car assembled entirely from 3D-printed nuts, bolts, brackets and other mechanical components.
