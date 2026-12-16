@@ -491,6 +491,13 @@ footer {
     border-radius: 7px;
 }
 
+.post-date {
+    font-style: italic;
+    font-size: .9em;
+    margin-top: -20px;
+    padding-top: 0;
+}
+
 @media (max-width: 860px) {
     .testimonials-grid {
         grid-template-columns: 1fr;
