@@ -99,3 +99,8 @@ In product and business, you do the same with customers, markets, and technology
 **The goal isn't to guarantee the outcome. It's to make better bets, survive the variance, and learn fast enough to improve the next one.**
 
 You don't get to choose the river card. You do get to choose whether you're making a good bet. Similarly, you can't control the market's response. You can control what you're willing to bet on it.
+
+On YouTube:
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/7e6MHtdYTEA?si=Q3va8BWPScde7tjt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ 
+ [Link to video](https://www.youtube.com/watch?v=7e6MHtdYTEA)
