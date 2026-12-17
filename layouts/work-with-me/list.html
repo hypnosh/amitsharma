@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ partial "work-with-me/styles.html" . }}
+<section class="wm-shell wm-index">
+  <div class="wm-index-hero">
+    <p class="wm-eyebrow">WORK WITH ME</p>
+    <h1>{{ .Params.headline | default "Product thinking. Business clarity. Better execution." }}</h1>
+    <div class="wm-index-intro">{{ .Content }}</div>
+  </div>
+
+  {{ with .Params.groups }}
+    {{ range . }}
+      <section class="wm-service-group">
+        <div class="wm-group-heading">
+          <p class="wm-eyebrow">{{ .eyebrow }}</p>
+          <h2>{{ .title }}</h2>
+          {{ with .description }}<p>{{ . }}</p>{{ end }}
+        </div>
+        <div class="wm-card-grid">
+          {{ $group := .key }}
+          {{ range where $.Pages "Params.group" $group }}
+            {{ partial "work-with-me/service-card.html" . }}
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+  {{ end }}
+
+  <section class="wm-bottom-cta">
+    <p class="wm-eyebrow">NOT SURE WHERE TO START?</p>
+    <div>
+      <h2>A useful conversation can be the first step.</h2>
+      <p>Bring the product, business or execution question you're working through.</p>
+    </div>
+    <a class="wm-button wm-button-dark" href="{{ .Site.BaseURL }}officehours/">Explore Office Hours <span aria-hidden="true">↗</span></a>
+  </section>
+</section>
+{{ end }}

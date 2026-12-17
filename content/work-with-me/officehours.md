@@ -1,0 +1,80 @@
+---
+title: "Office Hours"
+description: "A focused one-to-one conversation about product strategy, business decisions, growth or execution challenges."
+seoTitle: "Office Hours with Amit Sharma | Product and Business"
+eyebrow: "DIRECT ACCESS · ONE-TO-ONE"
+headline: "A difficult product decision deserves a better conversation."
+intro: "A focused conversation to discuss a product, business or execution question and get an experienced, independent perspective."
+heroImage: "images/work-with-me/office-hours.svg"
+imageAlt: "Editorial illustration of a quiet one-to-one advisory conversation"
+group: "access"
+weight: 1
+ctaLabel: "Book Office Hours"
+topmateURL: "https://topmate.io/amitsharma_product/2464367"
+secondaryCTA:
+  label: "What we can discuss"
+  url: "#what-we-examine"
+meta: ["One-to-one", "Practical perspective", "Focused conversation"]
+problem:
+  title: "Sometimes you need a sounding board, not another framework."
+  copy: "Founders and product leaders often have a consequential decision to make but lack an experienced, independent person to challenge the thinking and help identify a useful next step."
+fit:
+  title: "You have a question worth thinking through."
+  copy: "Bring a specific challenge, decision or opportunity. You do not need a polished brief, but a little context helps us use the time well."
+  bullets:
+    - "You are weighing a product or roadmap decision."
+    - "You are working through PMF, monetisation or GTM questions."
+    - "You need a second opinion on a plan, pitch or proposition."
+    - "You want an experienced product operator's perspective."
+examineTitle: "Things we can discuss"
+examine:
+  - title: "Product strategy"
+    copy: "Direction, roadmap choices and product-market fit."
+  - title: "Prioritisation"
+    copy: "Trade-offs, constraints and what deserves attention now."
+  - title: "Business model"
+    copy: "Value, monetisation and commercial assumptions."
+  - title: "Growth and GTM"
+    copy: "Customer acquisition, conversion and positioning."
+  - title: "Execution"
+    copy: "Team structure, operating rhythm and delivery challenges."
+  - title: "A second opinion"
+    copy: "An independent view on an idea, decision or difficult situation."
+outcomesTitle: "A useful next step, not a generic pep talk."
+outcomes:
+  - "A clearer framing of the question or decision."
+  - "Assumptions and trade-offs worth examining."
+  - "An independent perspective grounded in operating experience."
+  - "Practical next steps to consider."
+process:
+  - title: "Book a slot"
+    copy: "Choose an available time through the booking page."
+  - title: "Bring the question"
+    copy: "Share context or material in advance if it will help."
+  - title: "Work it through"
+    copy: "Use the conversation to challenge the thinking and identify next steps."
+proof:
+  title: "An operator's perspective, shaped by real product decisions."
+  copy: "I bring more than 18 years in digital product leadership across fintech, insurtech, wealthtech and consumer technology, alongside ongoing work with founders and startup ecosystems."
+  points:
+    - "Former product leadership at Coverfox and ICICI Direct."
+    - "Fractional product and startup advisory experience."
+    - "Startup mentoring and pitch evaluation."
+    - "Candid, practical and commercially grounded."
+bottomHeadline: "Bring the question you've been turning over."
+bottomCopy: "Book a focused conversation and let's work through it."
+faq:
+  - question: "Is this a free session?"
+    answer: "Please check the booking page for the current price and availability. The booking page is the source of truth for the session terms."
+  - question: "Do I need to prepare anything?"
+    answer: "A concise description of the question is enough. Share a deck, product link or other context in advance if it will make the conversation more useful."
+  - question: "Can we discuss anything?"
+    answer: "The session is intended for product, business, growth and execution questions where an experienced digital product perspective is useful."
+  - question: "Is this the same as a diagnostic engagement?"
+    answer: "No. Office Hours is a focused conversation. A deeper review of a product, pitch or funnel requires a separately scoped diagnostic."
+related:
+  - title: "Product Reality Check"
+    url: "/work-with-me/product-reality-check/"
+  - title: "Fractional CPO"
+    url: "/work-with-me/fractional-cpo/"
+---

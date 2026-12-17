@@ -1,0 +1,9 @@
+{{ with .Params.faq }}
+<section class="wm-faq-section">
+  <p class="wm-eyebrow">GOOD TO KNOW</p>
+  <h2>Frequently asked questions</h2>
+  {{ range . }}
+  <details class="wm-faq"><summary>{{ .question }}</summary><div class="wm-faq-answer"><p>{{ .answer }}</p></div></details>
+  {{ end }}
+</section>
+{{ end }}

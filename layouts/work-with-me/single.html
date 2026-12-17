@@ -1,0 +1,149 @@
+{{ define "main" }}
+{{ partial "work-with-me/styles.html" . }}
+<article class="wm-shell wm-service">
+  <nav class="wm-breadcrumb" aria-label="Breadcrumb">
+    <a href="/work-with-me/">Work With Me</a><span aria-hidden="true">/</span><span>{{ .Title }}</span>
+  </nav>
+
+  <section class="wm-service-hero">
+    <div class="wm-hero-copy">
+      <p class="wm-eyebrow">{{ .Params.eyebrow }}</p>
+      <h1>{{ .Params.headline | default .Title }}</h1>
+      <p class="wm-hero-intro">{{ .Params.intro }}</p>
+      <div class="wm-actions">
+        <a class="wm-button wm-button-dark" href="{{ .Params.topmateURL | default "https://topmate.io/amitsharma_product" }}">{{ .Params.ctaLabel | default "Book a session" }} <span aria-hidden="true">↗</span></a>
+        {{ with .Params.secondaryCTA }}<a class="wm-text-link" href="{{ .url }}">{{ .label }} <span aria-hidden="true">↓</span></a>{{ end }}
+      </div>
+      {{ with .Params.meta }}
+      <div class="wm-meta">
+        {{ range . }}<span>{{ . }}</span>{{ end }}
+        {{ with $.Params.price }}<span>{{ . }}</span>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    <div class="wm-hero-art">
+      {{ with .Params.heroImage }}
+        {{ $img := resources.Get . }}
+        {{ if $img }}
+          {{ $img = $img | minify }}
+          {{ if eq $img.MediaType.SubType "svg" }}
+            <img src="{{ $img.RelPermalink }}" alt="{{ $.Params.imageAlt | default $.Title }}">
+          {{ else }}
+            <img src="{{ $img.RelPermalink }}" alt="{{ $.Params.imageAlt | default $.Title }}" width="{{ $img.Width }}" height="{{ $img.Height }}">
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+
+  {{ with .Params.problem }}
+  <section class="wm-split-section">
+    <div><p class="wm-eyebrow">THE CHALLENGE</p><h2>{{ .title }}</h2></div>
+    <div class="wm-prose"><p>{{ .copy }}</p></div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.fit }}
+  <section class="wm-fit-section">
+    <div class="wm-section-heading">
+      <p class="wm-eyebrow">IS THIS FOR YOU?</p>
+      <h2>{{ .title }}</h2>
+      <p>{{ .copy }}</p>
+    </div>
+    <ul class="wm-check-list">
+      {{ range .bullets }}<li><span aria-hidden="true">✓</span>{{ . }}</li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  {{ with .Params.examine }}
+  <section class="wm-examine-section" id="what-we-examine">
+    <div class="wm-section-heading">
+      <p class="wm-eyebrow">THE WORK</p>
+      <h2>{{ $.Params.examineTitle | default "What we'll examine" }}</h2>
+      {{ with $.Params.examineIntro }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <div class="wm-examine-grid">
+      {{ range $i, $item := . }}
+      <div class="wm-examine-item">
+        <span class="wm-index-number">{{ printf "%02d" (add $i 1) }}</span>
+        <h3>{{ $item.title }}</h3>
+        <p>{{ $item.copy }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.outcomes }}
+  <section class="wm-outcomes">
+    <div><p class="wm-eyebrow">WHAT YOU LEAVE WITH</p><h2>{{ $.Params.outcomesTitle | default "A clearer view of what to do next." }}</h2></div>
+    <ul>{{ range . }}<li><span aria-hidden="true">✓</span>{{ . }}</li>{{ end }}</ul>
+  </section>
+  {{ end }}
+
+  {{ with .Params.process }}
+  <section class="wm-process-section">
+    <div class="wm-section-heading">
+      <p class="wm-eyebrow">THE FORMAT</p>
+      <h2>{{ $.Params.processTitle | default "How it works" }}</h2>
+    </div>
+    <div class="wm-process-grid">
+      {{ range $i, $step := . }}
+      <div class="wm-process-step">
+        <span class="wm-step-number">{{ printf "%02d" (add $i 1) }}</span>
+        <h3>{{ $step.title }}</h3>
+        <p>{{ $step.copy }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Params.proof }}
+  <section class="wm-proof">
+    <div><p class="wm-eyebrow">WHY WORK WITH ME</p><h2>{{ .title }}</h2></div>
+    <div class="wm-proof-copy"><p>{{ .copy }}</p>
+      {{ with .points }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ if .Content }}
+  <section class="wm-editorial-content wm-prose">
+    {{ .Content }}
+  </section>
+  {{ end }}
+
+  {{ with .Params.faq }}
+  <section class="wm-faq-section">
+    <p class="wm-eyebrow">GOOD TO KNOW</p>
+    <h2>Frequently asked questions</h2>
+    {{ range . }}
+    <details class="wm-faq">
+      <summary>{{ .question }}</summary>
+      <div class="wm-faq-answer"><p>{{ .answer }}</p></div>
+    </details>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  <section class="wm-bottom-cta">
+    <p class="wm-eyebrow">TAKE THE NEXT STEP</p>
+    <div>
+      <h2>{{ .Params.bottomHeadline | default "Let's work through the question that matters." }}</h2>
+      <p>{{ .Params.bottomCopy | default .Params.intro }}</p>
+    </div>
+    <a class="wm-button wm-button-dark" href="{{ .Params.topmateURL | default "https://topmate.io/amitsharma_product" }}">{{ .Params.ctaLabel | default "Book a session" }} <span aria-hidden="true">↗</span></a>
+  </section>
+
+  {{ with .Params.related }}
+  <aside class="wm-related">
+    <p class="wm-eyebrow">YOU MAY ALSO NEED</p>
+    <div class="wm-related-links">
+      {{ range . }}<a href="{{ .url }}">{{ .title }} <span aria-hidden="true">↗</span></a>{{ end }}
+    </div>
+  </aside>
+  {{ end }}
+</article>
+{{ end }}

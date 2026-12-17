@@ -1,0 +1,12 @@
+<a class="wm-service-card" href="{{ .RelPermalink }}">
+  <div class="wm-card-top">
+    <p class="wm-eyebrow">{{ .Params.cardEyebrow | default .Params.eyebrow }}</p>
+    {{ with .Params.heroImage }}
+      {{ $img := resources.Get . }}
+      {{ if $img }}<img src="{{ $img.RelPermalink }}" alt="" loading="lazy">{{ end }}
+    {{ end }}
+  </div>
+  <h3>{{ .Title }}</h3>
+  <p>{{ .Description }}</p>
+  <span class="wm-card-link">Explore the service <span aria-hidden="true">↗</span></span>
+</a>
