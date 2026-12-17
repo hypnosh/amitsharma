@@ -93,6 +93,13 @@
       <description>&lt;p&gt;During a recent office hours session, I spoke with a founder who had left his stable job a year earlier to build a promising SaaS platform. When I asked about his progress, he confidently replied that the product was &amp;ldquo;about 70% complete.&amp;rdquo; Curious, I pressed for details on what remained. His answer was vague: a few key integrations, some workflow refinements, additional polish, reporting features, and handling edge cases.&lt;/p&gt;&#xA;&lt;p&gt;As we talked, it became clear this wasn&amp;rsquo;t primarily a story of overwhelming technical complexity. Software rarely lingers at exactly 70% for months purely because of engineering challenges. Something deeper was at play.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Inside a Product Diagnostic Sprint</title>
+      <link>https://www.amitsharma.tech/posts/2026-05-inside-a-product-diagnostic-sprint/</link>
+      <pubDate>Sat, 30 May 2026 15:50:13 +0530</pubDate>
+      <guid>https://www.amitsharma.tech/posts/2026-05-inside-a-product-diagnostic-sprint/</guid>
+      <description>&lt;p&gt;I spent a week diagnosing a startup’s product, and somewhere in the middle of the conversations, I realised the problem wasn’t what the team thought it was.&lt;/p&gt;&#xA;&lt;p&gt;The original concern was around engagement. Users weren’t participating enough, retention wasn’t where they wanted it to be, and there was a strong feeling that the product needed “more” to become sticky. More features, more mechanics, more activation.&lt;/p&gt;&#xA;&lt;p&gt;But when I started tracing how the product actually behaved, a different picture emerged.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>What Founders Actually Want From a Head of Product</title>
       <link>https://www.amitsharma.tech/posts/2026-05-25-what-founders-actually-want-from-a-head-of-product/</link>
       <pubDate>Mon, 25 May 2026 00:00:00 +0000</pubDate>
