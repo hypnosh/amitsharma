@@ -1,0 +1,64 @@
+{{ define "main" }}
+{{ partial "work-with-me/styles.html" . }}
+<section class="wm-shell wm-index">
+  <div class="wm-index-hero">
+    <p class="wm-eyebrow">PRODUCT LAB</p>
+    <h1>{{ .Params.headline | default "Still curious. Still building." }}</h1>
+    <div class="wm-index-intro">{{ .Content }}</div>
+  </div>
+
+  {{ with .Params.projects }}
+    <section class="wm-service-group">
+      <div class="wm-group-heading">
+        <p class="wm-eyebrow">01 · THE LAB</p>
+        <h2>Things I'm tinkering with.</h2>
+        <p>Experiments, side projects and ideas taking shape.</p>
+      </div>
+      <div class="wm-card-grid">
+        {{ range . }}
+          {{ $url := .externalURL }}
+          {{ if $url }}<a class="wm-service-card" href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ else }}<article class="wm-service-card">{{ end }}
+            <div class="wm-card-top">
+              {{ with .status }}<p class="wm-eyebrow">{{ . }}</p>{{ end }}
+              {{ with .thumbnail }}
+                {{ $img := resources.Get . }}
+                {{ if $img }}<img src="{{ $img.RelPermalink }}" alt="" loading="lazy">{{ else }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+              {{ end }}
+            </div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+            {{ if $url }}<span class="wm-card-link">Visit project <span aria-hidden="true">↗</span></span>{{ end }}
+          {{ if $url }}</a>{{ else }}</article>{{ end }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  {{ with .Params.archive }}
+    <section class="wm-service-group">
+      <div class="wm-group-heading">
+        <p class="wm-eyebrow">02 · THE ARCHIVE</p>
+        <h2>Things built along the way.</h2>
+        <p>Older experiments, surviving memories and projects that deserve a place in the record.</p>
+      </div>
+      <div class="wm-card-grid">
+        {{ range . }}
+          {{ $url := .externalURL }}
+          {{ if $url }}<a class="wm-service-card" href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ else }}<article class="wm-service-card">{{ end }}
+            <div class="wm-card-top">
+              {{ with .year }}<p class="wm-eyebrow">{{ . }}</p>{{ end }}
+              {{ with .thumbnail }}
+                {{ $img := resources.Get . }}
+                {{ if $img }}<img src="{{ $img.RelPermalink }}" alt="" loading="lazy">{{ else }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+              {{ end }}
+            </div>
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+            {{ if $url }}<span class="wm-card-link">Explore <span aria-hidden="true">↗</span></span>{{ end }}
+          {{ if $url }}</a>{{ else }}</article>{{ end }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+</section>
+{{ end }}
