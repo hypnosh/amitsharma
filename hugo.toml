@@ -21,7 +21,11 @@ title = 'Amit Sharma - Digital Product Leader'
   linkedin = "https://www.linkedin.com/in/sharmakamit/"
   github = "https://www.github.com/hypnosh"
   image = "images/pmf/amit.jpg"
-  
+
+[pagination]
+  pagerSize = 10
+  path = "page"
+
 [related]
   threshold = 80
   includeNewer = true
