@@ -1,6 +1,6 @@
 ---
 date: '2026-12-30T14:44:51+05:30'
-draft: true
+draft: false
 title: '2026: A year of founders, hard problems and collaborations'
 description: "A look back at 2026: startup advisory, founder conversations, product challenges, ecosystem collaborations and lessons in product, execution and growth."
 keywords:
