@@ -269,7 +269,7 @@ evaluator:
 consulting:
   headline: "Want help applying the framework to your product?"
   link_text: "Book a conversation with Amit"
-  url: "/exploratory-call/"
+  url: "/officehours/"
 
 footer:
   author: "Amit Sharma"
