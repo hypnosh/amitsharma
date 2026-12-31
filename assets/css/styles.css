@@ -540,3 +540,16 @@ footer {
     }
 
 }
+
+ul.pagination {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+ul.pagination li {
+    min-width: 2.5rem;
+    text-align: center;
+}
